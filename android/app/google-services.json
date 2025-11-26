@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "103130116073",
+    "project_id": "rhombus-25b89",
+    "storage_bucket": "rhombus-25b89.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103130116073:android:34409c369bf254dd0ae578",
+        "android_client_info": {
+          "package_name": "com.rhombus.dashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "103130116073-4ja5qgnkm2v1a2dt34hsv6dvkvmg4698.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rhombus.dashboard",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "103130116073-iuqdt86bcc69ndd7eoefidv2p72or023.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKbAV8GtHG-NEPFMLY47k3YaNfa4mdreg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "103130116073-iuqdt86bcc69ndd7eoefidv2p72or023.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "103130116073-eantdb59bdmbom4u50u98d1e3bon18jn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rhombus.dashboard"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

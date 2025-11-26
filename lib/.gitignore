@@ -1,0 +1,9 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.buildlog/
+build/
+.idea/
+.packages
+.pub-cache/
+*.log
+*.lock

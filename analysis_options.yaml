@@ -1,0 +1,7 @@
+
+
+
+analyzer:
+  exclude:
+    - lib/custom_code/**
+    - lib/grenx_main/custom_functions.dart

@@ -1,0 +1,18 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "concreteCubes",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "clientdetails",
+          "arrayConfig": "CONTAINS"
+        },
+        {
+          "fieldPath": "sample",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ]
+}
